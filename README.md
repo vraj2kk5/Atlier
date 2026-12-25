@@ -16,6 +16,10 @@ python -m http.server 8000
 
 Visit http://localhost:8000 in a modern browser. You can also open `index.html` directly; no installation or build is needed.
 
+## Mobile preview
+
+The [latest CI run](https://github.com/vraj2kk5/Atlier/actions/workflows/ci.yml) includes an actual mobile-browser screenshot artifact named `atelier-mobile-preview`, created using synthetic sample images rather than personal wedding photographs. Download the artifact from a completed run to view it.
+
 ## What it does
 
 - Select up to 30 photos from your device.
